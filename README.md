@@ -33,4 +33,4 @@ I care about making things that are clear, useful, and easy to use.
 
 - 🌐 [Portfolio](https://jetsadakorn192-7.github.io/Portfolio_Me/)
 - 💼 [LinkedIn](https://www.linkedin.com/in/jetsadakorn-dutphayap-b61ba130a/)
-- 📧 Jetsadakorn.d@kkumail.com
+- 📧 Jetsadakorndutphayap@gmail.com
