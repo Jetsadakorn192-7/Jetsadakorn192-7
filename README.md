@@ -1,36 +1,28 @@
 # Hi, I'm Pooh 👋
 
-CS graduate from Khon Kaen University, focused on UX/UI and Product Design.
-I care about making things that are clear, useful, and easy to use.
+I'm a Computer Science graduate from Khon Kaen University focused on **software development**. I build web and desktop tools for everyday tasks, from reviewing Thai law offline to keeping a to-do list visible while I work.
+
+## Featured projects
+
+### [Law101](https://github.com/Jetsadakorn192-7/Law101) · [Live site](https://jetsadakorn192-7.github.io/Law101/)
+
+A study tool for reviewing Thai law. A Python build script turns Markdown notes and a document catalog into JSON for the website and a standalone HTML file for offline study.
+
+### [Todo Widget](https://github.com/Jetsadakorn192-7/ToDoList-Widget)
+
+A floating task list for macOS built with Python and PyQt6. I used AI to scaffold the app, then redesigned the interface so I could check off tasks without switching windows.
+
+## UX/UI experience
+
+I previously worked as a UX/UI designer on an ERP system for a state enterprise. That experience shapes how I approach development. I map out the user's workflow, prototype the interface in Figma, and check how easily someone can complete the task.
+
+[View my design portfolio](https://jetsadakorn192-7.github.io/Portfolio_Me/)
+
+## Skills
+
+**Development** · `Python` `PyQt6` `JavaScript` `HTML` `CSS`  
+**Design** · `Figma` `UX Research` `Wireframing` `Usability Testing`
 
 ---
 
-### What I do
-
-- Design user experiences with a research-first approach — wireframes, user flows, usability testing
-- Build and prototype ideas in code to understand constraints and make better design decisions
-- Currently exploring the intersection of design and development through hands-on projects
-
----
-
-### Featured Projects
-
-**[Todo Widget](https://github.com/Jetsadakorn192-7/ToDoList-Widget)** — A floating desktop productivity app for macOS. Designed and built through a vibe coding workflow: guided AI to scaffold the codebase, then redesigned the UI from scratch for clarity and usability.
-
-**[Portfolio](https://github.com/Jetsadakorn192-7/Portfolio_Me)** — Personal portfolio showcasing UX/UI and product design work.
-🌐 [Visit site](https://jetsadakorn192-7.github.io/Portfolio_Me/)
-
----
-
-### Skills
-
-`Figma` `UX Research` `Wireframing` `Usability Testing`
-`Python` `PyQt6` `HTML` `CSS` `JavaScript`
-
----
-
-### Connect
-
-- 🌐 [Portfolio](https://jetsadakorn192-7.github.io/Portfolio_Me/)
-- 💼 [LinkedIn](https://www.linkedin.com/in/jetsadakorn-dutphayap-b61ba130a/)
-- 📧 Jetsadakorndutphayap@gmail.com
+[LinkedIn](https://www.linkedin.com/in/jetsadakorn-dutphayap-b61ba130a/) · [Email](mailto:Jetsadakorndutphayap@gmail.com)
